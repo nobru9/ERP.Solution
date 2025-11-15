@@ -3625,11 +3625,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj",
       "projectName": "ERP.Infrastructure",
-      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\Bruno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Bruno\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -3644,8 +3644,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj": {
-              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj"
+            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj": {
+              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj"
             }
           }
         }

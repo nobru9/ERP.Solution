@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Launch (ERP.ML)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/ERP.ML/bin/Debug/net9.0/ERP.ML.dll",
+      "args": [ "Inspect", "Train" ],
+      "cwd": "${workspaceFolder}/src/ERP.ML",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

@@ -2342,11 +2342,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
+      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
       "projectName": "ERP.Api",
-      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
+      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
       "packagesPath": "C:\\Users\\Bruno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Api\\obj\\",
+      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Api\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Bruno\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -2361,11 +2361,11 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj": {
-              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj"
+            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj": {
+              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj"
             },
-            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj"
+            "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Infrastructure\\ERP.Infrastructure.csproj"
             }
           }
         }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cNFGpbbjPhI=",
+  "dgSpecHash": "StF0+ddEmUI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
+  "projectFilePath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Api\\ERP.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Bruno\\.nuget\\packages\\awssdk.core\\4.0.3\\awssdk.core.4.0.3.nupkg.sha512",
     "C:\\Users\\Bruno\\.nuget\\packages\\awssdk.s3\\4.0.11.1\\awssdk.s3.4.0.11.1.nupkg.sha512",

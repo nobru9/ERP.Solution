@@ -1,11 +1,16 @@
 using Microsoft.ML;
 using ERP.Core.Models;
+using Microsoft.ML.Data;
+using System.Linq;
+using System.IO;
+using System;
+
 
 namespace ERP.ML
 {
     public class TrainModel
     {
-        public static void Main()
+        public static void InitializeTrain()
         {
             var mlContext = new MLContext();
 
@@ -24,4 +29,6 @@ namespace ERP.ML
             Console.WriteLine("Modelo treinado e salvo como model.zip");
         }
     }
+
+
 }

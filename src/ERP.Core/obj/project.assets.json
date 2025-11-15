@@ -613,11 +613,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj",
+      "projectUniqueName": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj",
       "projectName": "ERP.Core",
-      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj",
+      "projectPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\ERP.Core.csproj",
       "packagesPath": "C:\\Users\\Bruno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.Core\\obj\\",
+      "outputPath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.Core\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Bruno\\AppData\\Roaming\\NuGet\\NuGet.Config"

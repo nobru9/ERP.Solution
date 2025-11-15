@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "19nLXWUU8to=",
+  "dgSpecHash": "8dKeftjyKo4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\ERP.Solution\\src\\ERP.ML\\ERP.ML.csproj",
+  "projectFilePath": "C:\\Users\\Bruno\\source\\repos\\ERP.Solution\\src\\ERP.ML\\ERP.ML.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Bruno\\.nuget\\packages\\microsoft.ml\\4.0.3\\microsoft.ml.4.0.3.nupkg.sha512",
     "C:\\Users\\Bruno\\.nuget\\packages\\microsoft.ml.cpumath\\4.0.3\\microsoft.ml.cpumath.4.0.3.nupkg.sha512",
